@@ -39,7 +39,7 @@ def probar_conexion():
 
 with gr.Blocks(title="Analista de datos CSV") as demo:
     gr.Markdown("# 📊 Analista de datos CSV\n"
-                "Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás")
+                "Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás - Julio, Diego, Luis y Santiago")
     datos = gr.State(None)       # archivo cargado por esta persona, su análisis y su chat
 
     with gr.Tabs():
